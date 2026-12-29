@@ -1,7 +1,5 @@
 # Chatbot con Google Drive e IA en Python
 
-Código del artículo [Chatbot con Google Drive: cómo responder preguntas de clientes con IA y ahorrar horas de soporte](https://elblogdeia.blog/?p=2136).
-
 El ejemplo recupera un fragmento mediante búsqueda léxica, conserva su fuente y permite generar una respuesta con la API de OpenAI. Incluye exportación de un Google Doc autorizado.
 
 ## Requisitos
